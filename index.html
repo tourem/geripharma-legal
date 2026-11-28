@@ -54,8 +54,8 @@ consultations vidéo.</p>
 santé, qui sont des données sensibles. Cette politique décrit quelles données sont collectées,
 pourquoi, comment elles sont sécurisées, avec qui elles sont partagées et quels sont vos droits.</p>
 <p>Elle s'applique à l'application mobile Geripharma (<code>com.geripharma.app</code>) sur Android et
-iOS, aux objets connectés qui lui sont associés, et aux services rendus par nos serveurs, où que vous
-résidiez.</p>
+iOS, à l'espace web réservé aux professionnels de santé, et aux services rendus par nos serveurs, où
+que vous résidiez.</p>
 <h2>2. Qui est responsable de vos données ?</h2>
 <p>L'application Geripharma est éditée par <strong>Gerimassy Consulting SRL</strong>, société de
 droit belge, qui est responsable du traitement de vos données.</p>
@@ -87,7 +87,8 @@ appliquons le plus protecteur.</p>
 <table>
 <tr><th>Catégorie</th><th>Données concernées</th></tr>
 <tr><td><strong>Compte et identification</strong></td><td>Adresse e-mail, mot de passe (jamais stocké
-en clair), prénom, nom, identifiant médical, méthode d'authentification. Si vous vous connectez par
+en clair), prénom, nom, identifiant médical, pays et fuseau horaire (pour vos rappels et les numéros
+d'urgence de votre pays), méthode d'authentification. Si vous vous connectez par
 téléphone : votre numéro de téléphone et les codes de connexion à usage unique envoyés par SMS (seule
 leur empreinte est conservée, 10 minutes de validité). Le code secret à 4 chiffres et l'empreinte
 digitale ou le visage qui ouvrent l'application restent sur votre téléphone : ils ne nous sont jamais
@@ -97,7 +98,21 @@ dominante.</td></tr>
 <tr><td><strong>Données cliniques et gérontologiques</strong></td><td>Allergies, antécédents
 médicaux, nombre de pathologies chroniques, notes du professionnel de santé, scores d'autonomie et de
 cognition (ADL, IADL, MMSE, CFS), documents médicaux que vous ajoutez, rendez-vous et consultations
-vidéo.</td></tr>
+vidéo (dont l'heure de première entrée et de dernière sortie de chaque participant).</td></tr>
+<tr><td><strong>Événements de santé</strong></td><td>Chute, malaise, hospitalisation ou autre événement
+que vous ou votre aidant signalez depuis l'application : type, date et heure, commentaire écrit
+facultatif ou, lorsque la fonction est proposée, enregistrement vocal, et auteur du signalement. Ils sont lus par ceux qui voient vos
+mesures (vos médecins, le soignant de votre établissement, les aidants à qui vous avez ouvert vos
+mesures).</td></tr>
+<tr><td><strong>Messages</strong></td><td>Messages échangés avec les médecins qui vous suivent :
+texte et, lorsque la fonction est proposée, enregistrements vocaux, avec leur date et le fait qu'ils
+ont été lus. Un aidant à qui vous avez ouvert la messagerie lit vos conversations et, s'il est autorisé
+à saisir, écrit en votre nom : son nom est alors indiqué sous le message, pour vous comme pour le
+médecin.</td></tr>
+<tr><td><strong>Avis de l'administrateur médical</strong></td><td>Avis écrit qu'un médecin
+administrateur de la plateforme peut verser à votre dossier, et réponses de vos médecins, datés et
+signés. Ils sont lus uniquement par l'administrateur et les médecins qui vous suivent ; ils ne sont
+ni modifiables ni supprimables.</td></tr>
 <tr><td><strong>Photos</strong></td><td>Photos que vous prenez avec l'appareil photo ou choisissez dans
 votre galerie depuis l'application : document médical (ordonnance papier, résultat d'analyse) ajouté à
 vos documents, ou boîte d'un médicament. Seule la photo choisie est lue, jamais le reste de votre
@@ -107,14 +122,17 @@ ouvert vos documents ou votre traitement. Un aidant autorisé à saisir, à qui 
 documents, peut aussi en ajouter pour vous ; il est alors indiqué comme leur auteur et peut supprimer ceux
 qu'il a ajoutés. Vous pouvez supprimer les documents que vous avez ajoutés vous-même ou qu'un de vos
 aidants a ajoutés ; les photos sont effacées avec votre compte.</td></tr>
-<tr><td><strong>Mesures que vous enregistrez</strong></td><td>Constantes que vous saisissez (glycémie,
-tension artérielle, etc.) et mesures issues du gérontomètre (force de préhension, force de miction,
-rythme des selles, apports caloriques).</td></tr>
-<tr><td><strong>Données de télémétrie</strong></td><td>Lorsqu'un bracelet connecté est associé à
-votre compte : fréquence cardiaque, tension artérielle, saturation en oxygène (SpO₂), nombre de pas
-quotidiens, détection de mouvements et de chutes.</td></tr>
-<tr><td><strong>Traitements médicamenteux</strong></td><td>Prescriptions, prises de médicaments,
-observance et gestion de la polymédication. Médicaments achetés sans ordonnance et remèdes traditionnels
+<tr><td><strong>Mesures que vous enregistrez</strong></td><td>Constantes saisies par vous, votre aidant
+ou un soignant (glycémie, tension artérielle, poids, etc.), avec leur date et leur auteur. Lorsque la
+fonction est proposée, une photo de l'écran de l'appareil de mesure peut être jointe : elle est lue par ceux qui
+voient vos mesures et effacée avec la mesure et avec votre compte.</td></tr>
+<tr><td><strong>Traitements médicamenteux</strong></td><td>Prescriptions, prises de médicaments
+(cochées, annulées ou déclarées non faites, avec le motif choisi : oubli, rupture de stock, prix, effet
+indésirable, jeûne ou autre) et leur auteur, observance et gestion de la polymédication. Stock de
+médicaments que vous saisissez (quantité et date du décompte), seuil d'alerte de stock, demandes de
+renouvellement adressées à votre médecin et notifications de stock bas ou de fin de traitement, envoyées
+à vous et aux aidants à qui vous avez ouvert votre traitement. Prix d'une boîte et coût mensuel estimé
+de votre traitement. Médicaments achetés sans ordonnance et remèdes traditionnels
 que vous ou votre aidant déclarez (nom, genre, fréquence approximative, photo facultative) : lus par vos
 médecins et repris sur votre fiche d'urgence, ils ne sont pas analysés pour les interactions.</td></tr>
 <tr><td><strong>Copies de prescription</strong></td><td>Copie datée de vos prescriptions en cours, générée
@@ -131,9 +149,18 @@ seule, par l'administrateur de la plateforme.</td></tr>
 le transmettre à un confrère : identité, allergies, antécédents, traitements en cours et arrêtés,
 produits que vous déclarez prendre sans ordonnance, observance sur 30 jours, dernières mesures et, s'il le choisit, notes de consultation. Elle est rangée
 dans vos documents, ni modifiable ni supprimable.</td></tr>
-<tr><td><strong>Contacts de vos proches</strong></td><td>Nom, numéro de téléphone, adresse e-mail et
-canal de contact préféré (e-mail, SMS ou WhatsApp) des personnes que vous désignez comme contacts ou
-aidants autorisés.</td></tr>
+<tr><td><strong>Contacts de vos proches</strong></td><td>Nom, numéro de téléphone, adresse e-mail,
+canal de contact préféré (e-mail ou SMS) et ordre de priorité des personnes que vous désignez comme
+contacts ou aidants autorisés. Pour les alertes et le bilan hebdomadaire décrits ci-dessous : date à
+laquelle chaque proche a été informé, date de son accord et, le cas échéant, de sa désinscription.</td></tr>
+<tr><td><strong>Alertes aux proches et bilan hebdomadaire</strong></td><td>Lorsque la fonction est
+proposée et selon vos réglages : si une prise n'est pas cochée, un SMS vous est envoyé, puis vos proches
+sont prévenus l'un après l'autre. Le message indique votre prénom et l'heure prévue ; il ne cite le
+médicament que si <strong>vous</strong> l'avez accepté dans l'application. Chaque proche reçoit un lien
+pour indiquer qu'il s'en occupe ou pour ne plus recevoir ces messages. Le bilan hebdomadaire envoyé à
+vos aidants (notification) et aux proches qui l'ont accepté (SMS) ne contient que votre prénom et des chiffres : prises
+cochées sur prises prévues, nombre de mesures saisies et date du prochain rendez-vous. Nous conservons
+la trace de ces envois.</td></tr>
 <tr><td><strong>Abonnement et paiement</strong></td><td>Offre choisie, montant, date et statut de
 chaque paiement, échéance de l'abonnement et, lorsqu'un aidant paie pour son proche, l'identité du
 payeur. Le paiement se fait par <strong>Orange Money</strong> : votre numéro Orange Money et votre code
@@ -152,9 +179,9 @@ alertes pour les professionnels. Ces événements ne contiennent <strong>ni nom 
 de mesure, ni aucune autre donnée</strong>.</td></tr>
 </table>
 <p><strong>D'où viennent ces données ?</strong> La plupart proviennent de vous : ce que vous saisissez
-dans l'application, ce que vous y déposez, et les mesures produites par les objets connectés que vous
-utilisez. Certaines données cliniques sont enregistrées par le professionnel de santé qui vous suit,
-dans le cadre de votre prise en charge. Les données techniques sont produites automatiquement par
+dans l'application et ce que vous y déposez. Certaines sont saisies pour vous par les aidants que vous
+avez autorisés ou par le soignant de votre établissement. Certaines données cliniques sont enregistrées
+par les professionnels de santé qui vous suivent, dans le cadre de votre prise en charge. Les données techniques sont produites automatiquement par
 l'application et par nos serveurs.</p>
 <p>Lorsque vous enregistrez un proche comme contact ou comme aidant autorisé, vous nous communiquez
 des données le concernant : il vous appartient de l'en informer. Nous n'utilisons ces données que
@@ -174,9 +201,13 @@ téléconsultation</td>
 traitement est nécessaire à votre prise en charge sanitaire et à la gestion du service de soins. Il
 est effectué par des professionnels de santé soumis au secret professionnel, ou sous leur
 responsabilité, conformément à l'article 9.3 du RGPD.</td></tr>
-<tr><td>Alimenter le tableau de bord clinique et calculer les indicateurs de fragilité (risque de
-sarcopénie, risque de chute)</td>
+<tr><td>Alimenter le tableau de bord clinique (scores d'autonomie et de cognition, suivi des prises,
+des mesures et des événements de santé)</td>
 <td>Art. 6.1.b et art. 9.2.h du RGPD</td></tr>
+<tr><td>Prévenir vos proches lorsqu'une prise n'est pas cochée et leur adresser un bilan hebdomadaire,
+selon vos réglages</td>
+<td>Art. 6.1.b et art. 9.2.h du RGPD. Citer le nom du médicament dans ces messages repose sur votre
+consentement explicite (art. 9.2.a), que vous pouvez retirer à tout moment dans l'application.</td></tr>
 <tr><td>Transmettre les rapports de synthèse entre vous, vos aidants autorisés et les professionnels
 de santé référents</td>
 <td>Art. 6.1.b et art. 9.2.h du RGPD. La désignation d'un aidant autorisé relève de votre décision et
@@ -211,6 +242,19 @@ professionnel de santé qui vous suit. Nous ne réalisons aucun profilage à d'a
 <h2>6. Qui a accès à vos données ?</h2>
 <p><strong>Votre équipe soignante.</strong> Le professionnel de santé qui vous suit accède à votre
 dossier dans le cadre de votre prise en charge. Il est tenu au secret professionnel.</p>
+<p><strong>Le confrère avec qui votre médecin partage votre suivi.</strong> Lorsque la fonction est
+proposée, votre médecin traitant peut partager votre suivi avec un autre médecin, pour une durée
+limitée ou jusqu'au retrait du partage. Ce confrère, tenu au secret, a alors le même accès que votre
+médecin traitant. Vous êtes prévenu à chaque partage et à chaque retrait.</p>
+<p><strong>Les soignants de votre établissement.</strong> Si vous êtes suivi par un établissement de
+soins, ses soignants accèdent à votre dossier de soins pour votre prise en charge et peuvent saisir
+pour vous une mesure ou une prise ; leurs saisies portent leur nom. Votre médecin ou l'administrateur
+peut aussi vous rattacher à un soignant précis, qui vous retrouve alors dans sa liste de patients.</p>
+<p><strong>L'administrateur médical de la plateforme.</strong> Un médecin administrateur, tenu au
+secret, peut consulter les dossiers pour suivre la qualité de la prise en charge et y verser un avis à
+l'attention de vos médecins. Il ne modifie pas vos données de soin. Chaque ouverture de votre fiche
+par l'administrateur, lorsqu'il ne fait pas partie de vos médecins, est enregistrée (qui, quel
+dossier, quand) dans un journal d'accès.</p>
 <p><strong>Le confrère à qui votre médecin transmet une synthèse.</strong> Pour un avis ou un relais
 de votre prise en charge, votre médecin peut transmettre la synthèse de votre dossier à un autre
 professionnel de santé, lui aussi tenu au secret. La synthèse étant rangée dans vos documents, vous la
@@ -218,6 +262,8 @@ voyez, ainsi que les personnes qui ont accès à vos documents (gestionnaire de 
 soins, aidants à qui vous avez ouvert vos documents).</p>
 <p><strong>Les aidants que vous autorisez.</strong> Vous décidez qui, parmi vos proches, peut accéder
 à quoi. Cette autorisation est révocable à tout moment depuis l'application.</p>
+<p><strong>Les proches que vous désignez comme contacts.</strong> Ils ne reçoivent que les alertes et
+le bilan hebdomadaire décrits au paragraphe 4, selon vos réglages, et peuvent s'en désinscrire.</p>
 <p><strong>Les personnes à qui vous partagez un document.</strong> Depuis l'application, vous pouvez
 partager un document, par exemple une copie de prescription avec votre pharmacien, par l'application
 de votre choix (messagerie, e-mail…). Le destinataire reçoit alors le document : c'est vous qui le
@@ -240,7 +286,9 @@ des documents</td><td>Union européenne (région <code>europe-west1</code>, Belg
 <tr><td>NRS360</td><td>Envoi des SMS de notification et des codes de connexion</td><td>Mali</td></tr>
 <tr><td>Orange Money</td><td>Traitement des paiements d'abonnement</td><td>Mali</td></tr>
 <tr><td>VIDAL</td><td>Base de référence sur les médicaments, consultée par nos serveurs pour afficher
-les notices. Cette consultation porte sur des références de médicaments, non sur votre identité.</td>
+les notices et pour détecter les interactions et contre-indications de vos traitements. Pour cette
+analyse, VIDAL reçoit vos traitements (médicaments, doses, fréquences, durées) et votre profil (sexe, date de
+naissance, poids, taille), <strong>sans votre nom ni vos coordonnées</strong>.</td>
 <td>Union européenne</td></tr>
 </table>
 <p>Nous pouvons également communiquer vos données aux autorités judiciaires ou administratives
@@ -258,7 +306,10 @@ des paiements) et, pour certaines opérations techniques, des prestataires étab
 transferts sont encadrés par les <strong>clauses contractuelles types</strong> adoptées par la
 Commission européenne (article 46.2.c du RGPD), complétées le cas échéant par des mesures techniques
 et organisationnelles supplémentaires. Les données transférées sont limitées à ce que la prestation
-exige : un numéro de téléphone et le contenu d'une notification pour l'envoi de SMS, une référence
+exige : un numéro de téléphone et le contenu d'une notification pour l'envoi de SMS (pour une alerte,
+à vous ou à un proche : votre prénom, l'heure prévue et, seulement si vous l'avez accepté, le nom du
+médicament ; pour le bilan hebdomadaire : votre prénom, les dates de la semaine, le nombre de prises
+cochées sur prévues, le nombre de mesures saisies et la date du prochain rendez-vous), une référence
 d'abonnement, un montant et un statut de transaction pour le paiement. <strong>Aucun document médical ni aucun
 dossier de santé n'est transféré à ces prestataires.</strong></p>
 <p><strong>Transferts depuis les pays d'Afrique de l'Ouest.</strong> Pour les patients qui y
@@ -280,6 +331,10 @@ sécurisé) et <strong>au repos</strong> dans nos bases de données.</li>
 durée de vie limitée.</li>
 <li>Vos documents médicaux ne sont pas exposés publiquement : ils sont servis par des liens signés à
 usage restreint, qui expirent au bout de quinze minutes.</li>
+<li>Pour que l'application fonctionne sans réseau, une copie de votre fiche d'urgence, de vos
+traitements et de votre agenda des prises est gardée sur votre téléphone, <strong>chiffrée</strong>
+(Keychain sur iOS, Keystore sur Android). Les photos de vos boîtes de médicaments sont gardées dans un
+espace privé de l'application. Ces copies sont effacées lorsque vous vous déconnectez.</li>
 <li>Les secrets techniques du service sont conservés dans un coffre-fort géré (Google Secret
 Manager).</li>
 <li>L'accès aux informations du patient est strictement limité aux professionnels de santé habilités
@@ -291,18 +346,19 @@ et aux personnes que vous avez explicitement autorisées.</li>
 été collectées, puis pendant les durées d'archivage que la loi impose.</p>
 <table>
 <tr><th>Catégorie</th><th>Durée de conservation</th></tr>
-<tr><td>Dossier de santé et données cliniques (antécédents, scores ADL, IADL, MMSE, CFS, mesures du
-gérontomètre, prescriptions, documents médicaux)</td>
+<tr><td>Dossier de santé et données cliniques (antécédents, scores ADL, IADL, MMSE, CFS, mesures,
+événements de santé, prescriptions et prises, messages avec vos soignants, avis, documents
+médicaux)</td>
 <td>Pendant la durée de la relation de soin, puis archivés <strong>30 ans à compter du dernier
 contact</strong>, sans excéder 50 ans</td></tr>
-<tr><td>Données de télémétrie du bracelet connecté (pas, fréquence cardiaque, saturation)</td>
-<td>12 mois glissants dans le tableau de bord actif ; au-delà, les données sont anonymisées ou
-supprimées</td></tr>
+<tr><td>Journal des consultations de votre dossier par l'administrateur médical</td>
+<td>Pendant la durée d'archivage de votre dossier de santé</td></tr>
 <tr><td>Compte, identification et profil</td>
 <td>Pendant toute la durée d'utilisation de l'application, puis supprimées ou anonymisées dans un
 délai maximum de <strong>30 jours</strong> suivant la clôture du compte ou une demande formelle
 d'effacement, sous réserve de l'archivage du dossier de santé indiqué ci-dessus</td></tr>
-<tr><td>Contacts de vos proches</td><td>Supprimés à la clôture du compte</td></tr>
+<tr><td>Contacts de vos proches</td><td>Supprimés dans un délai maximum de <strong>30 jours</strong>
+suivant la clôture du compte ; un proche qui se désinscrit ne reçoit plus aucun message</td></tr>
 <tr><td>Abonnement et facturation</td><td>10 ans à compter de la clôture de l'exercice comptable
 concerné, conformément à la législation comptable belge</td></tr>
 <tr><td>Journaux techniques du serveur</td><td>12 mois</td></tr>

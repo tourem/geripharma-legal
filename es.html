@@ -53,9 +53,9 @@ videoconsultas.</p>
 <p>Nos comprometemos a proteger la privacidad de nuestros usuarios y, en particular, los datos de
 salud, que son datos sensibles. Esta política describe qué datos se recogen, con qué finalidad, cómo
 se protegen, con quién se comparten y cuáles son sus derechos.</p>
-<p>Se aplica a la aplicación móvil Geripharma (<code>com.geripharma.app</code>) en Android e iOS, a
-los objetos conectados asociados a ella y a los servicios prestados por nuestros servidores, con
-independencia de su lugar de residencia.</p>
+<p>Se aplica a la aplicación móvil Geripharma (<code>com.geripharma.app</code>) en Android e iOS, al
+espacio web reservado a los profesionales sanitarios y a los servicios prestados por nuestros
+servidores, con independencia de su lugar de residencia.</p>
 <h2>2. ¿Quién es el responsable de sus datos?</h2>
 <p>La aplicación Geripharma está editada por <strong>Gerimassy Consulting SRL</strong>, sociedad de
 derecho belga, responsable del tratamiento de sus datos.</p>
@@ -86,8 +86,8 @@ servicio. Cuando estos marcos difieren, aplicamos el más protector.</p>
 <table>
 <tr><th>Categoría</th><th>Datos afectados</th></tr>
 <tr><td><strong>Cuenta e identificación</strong></td><td>Dirección de correo electrónico, contraseña
-(nunca almacenada en texto claro), nombre, apellidos, identificador médico, método de
-autenticación. Si accede con su teléfono: su número de teléfono y los códigos de acceso de un solo uso
+(nunca almacenada en texto claro), nombre, apellidos, identificador médico, país y zona horaria (para
+sus recordatorios y los números de emergencia de su país), método de autenticación. Si accede con su teléfono: su número de teléfono y los códigos de acceso de un solo uso
 enviados por SMS (solo se conserva su huella criptográfica, válidos 10 minutos). El código secreto de 4
 cifras y la huella dactilar o la cara que abren la aplicación se quedan en su teléfono: nunca se nos
 transmiten.</td></tr>
@@ -95,7 +95,20 @@ transmiten.</td></tr>
 dominante.</td></tr>
 <tr><td><strong>Datos clínicos y gerontológicos</strong></td><td>Alergias, antecedentes médicos,
 número de patologías crónicas, notas del profesional sanitario, escalas de autonomía y de cognición
-(ADL, IADL, MMSE, CFS), documentos médicos que usted añade, citas y videoconsultas.</td></tr>
+(ADL, IADL, MMSE, CFS), documentos médicos que usted añade, citas y videoconsultas (incluida la hora
+de la primera entrada y de la última salida de cada participante).</td></tr>
+<tr><td><strong>Eventos de salud</strong></td><td>Caída, malestar, hospitalización u otro evento que
+usted o su cuidador señalan desde la aplicación: tipo, fecha y hora, comentario escrito opcional o,
+cuando la función está disponible, grabación de voz, y autor del aviso. Los leen quienes ven sus mediciones (sus médicos, los profesionales de su
+centro asistencial, los cuidadores a los que abrió sus mediciones).</td></tr>
+<tr><td><strong>Mensajes</strong></td><td>Mensajes intercambiados con los médicos que le atienden:
+texto y, cuando la función está disponible, grabaciones de voz, con su fecha y si han sido leídos. Un
+cuidador al que abrió la mensajería lee sus conversaciones y, si está autorizado a introducir datos,
+escribe en su nombre: su nombre se indica entonces bajo el mensaje, para usted y para el médico.</td></tr>
+<tr><td><strong>Opiniones del administrador médico</strong></td><td>Opinión escrita que un médico
+administrador de la plataforma puede añadir a su historial, y respuestas de sus médicos, fechadas y
+firmadas. Solo las leen el administrador y los médicos que le atienden; no pueden modificarse ni
+eliminarse.</td></tr>
 <tr><td><strong>Fotos</strong></td><td>Fotos que usted hace con la cámara o elige en su galería desde la
 aplicación: documento médico (receta en papel, resultado de análisis) añadido a sus documentos, o caja
 de un medicamento. Solo se lee la foto elegida, nunca el resto de su galería; se reduce antes del envío
@@ -105,14 +118,17 @@ tratamiento. Un cuidador autorizado a introducir datos, al que ha abierto sus do
 añadirlos por usted; figura entonces como su autor y puede eliminar los que añadió. Puede eliminar los
 documentos que añadió usted mismo o que añadió uno de sus cuidadores; las fotos se borran con su
 cuenta.</td></tr>
-<tr><td><strong>Mediciones que usted registra</strong></td><td>Constantes que usted introduce
-(glucemia, tensión arterial, etc.) y mediciones procedentes del gerontómetro (fuerza de prensión,
-fuerza de micción, ritmo intestinal, aporte calórico).</td></tr>
-<tr><td><strong>Datos de telemetría</strong></td><td>Cuando hay una pulsera conectada asociada a su
-cuenta: frecuencia cardiaca, tensión arterial, saturación de oxígeno (SpO₂), número de pasos diarios,
-detección de movimientos y de caídas.</td></tr>
-<tr><td><strong>Tratamientos farmacológicos</strong></td><td>Prescripciones, tomas de medicamentos,
-adherencia y gestión de la polimedicación. Medicamentos comprados sin receta y remedios tradicionales
+<tr><td><strong>Mediciones que usted registra</strong></td><td>Constantes introducidas por usted, su
+cuidador o un profesional (glucemia, tensión arterial, peso, etc.), con su fecha y su autor. Cuando la
+función está disponible, puede adjuntarse una foto de la pantalla del aparato de medida: la leen
+quienes ven sus mediciones y se borra con la medición y con su cuenta.</td></tr>
+<tr><td><strong>Tratamientos farmacológicos</strong></td><td>Prescripciones, tomas de medicamentos
+(marcadas, anuladas o declaradas no tomadas, con el motivo elegido: olvido, falta de existencias,
+precio, efecto adverso, ayuno u otro) y su autor, adherencia y gestión de la polimedicación. Existencias
+de medicamentos que usted introduce (cantidad y fecha del recuento), umbral de alerta de existencias,
+solicitudes de renovación enviadas a su médico y notificaciones de existencias bajas o de fin de
+tratamiento, enviadas a usted y a los cuidadores a los que abrió su tratamiento. Precio de una caja y
+coste mensual estimado de su tratamiento. Medicamentos comprados sin receta y remedios tradicionales
 que usted o su cuidador declaran (nombre, tipo, frecuencia aproximada, foto opcional): los leen sus
 médicos y figuran en su ficha de emergencia; no se analizan para las interacciones.</td></tr>
 <tr><td><strong>Copias de prescripción</strong></td><td>Copia fechada de sus prescripciones en curso,
@@ -130,8 +146,18 @@ enviarlo a un colega: identidad, alergias, antecedentes, tratamientos en curso y
 productos que declara tomar sin receta, adherencia a 30 días, últimas mediciones y, si así lo decide, las notas de consulta. Se guarda en sus
 documentos y no puede modificarse ni eliminarse.</td></tr>
 <tr><td><strong>Contactos de sus allegados</strong></td><td>Nombre, número de teléfono, dirección de
-correo electrónico y canal de contacto preferido (correo, SMS o WhatsApp) de las personas que usted
-designa como contactos o cuidadores autorizados.</td></tr>
+correo electrónico, canal de contacto preferido (correo o SMS) y orden de prioridad de las personas que
+usted designa como contactos o cuidadores autorizados. Para las alertas y el resumen semanal descritos
+a continuación: fecha en que se informó a cada allegado, fecha de su acuerdo y, en su caso, de su
+baja.</td></tr>
+<tr><td><strong>Alertas a los allegados y resumen semanal</strong></td><td>Cuando la función está
+disponible y según sus ajustes: si una toma no se marca, se le envía un SMS y después se avisa a sus
+allegados uno tras otro. El mensaje indica su nombre y la hora prevista; solo cita el medicamento si
+<strong>usted</strong> lo ha aceptado en la aplicación. Cada allegado recibe un enlace para indicar que
+se ocupa o para dejar de recibir estos mensajes. El resumen semanal enviado a sus cuidadores
+(notificación) y a los allegados que lo han aceptado (SMS) solo contiene su nombre y cifras: tomas marcadas sobre
+tomas previstas, número de mediciones introducidas y fecha de la próxima cita. Conservamos el registro
+de estos envíos.</td></tr>
 <tr><td><strong>Suscripción y pago</strong></td><td>Oferta elegida, importe, fecha y estado de cada
 pago, fecha de fin de la suscripción y, cuando un cuidador paga por su familiar, la identidad del
 pagador. El pago se realiza con <strong>Orange Money</strong>: su número Orange Money y su código
@@ -150,9 +176,9 @@ alertas por los profesionales. Estos eventos <strong>no contienen ningún nombre
 valor de medida ni ningún otro dato</strong>.</td></tr>
 </table>
 <p><strong>¿De dónde proceden estos datos?</strong> La mayoría proceden de usted: lo que introduce en
-la aplicación, lo que deposita en ella y las mediciones producidas por los objetos conectados que
-utiliza. Algunos datos clínicos los registra el profesional sanitario que le atiende, en el marco de
-su asistencia. Los datos técnicos se generan automáticamente por la aplicación y por nuestros
+la aplicación y lo que deposita en ella. Algunos los introducen por usted los cuidadores que ha
+autorizado o los profesionales de su centro asistencial. Algunos datos clínicos los registran los
+profesionales sanitarios que le atienden, en el marco de su asistencia. Los datos técnicos se generan automáticamente por la aplicación y por nuestros
 servidores.</p>
 <p>Cuando registra a un allegado como contacto o como cuidador autorizado, nos facilita datos que le
 conciernen: le corresponde a usted informarle. Solo utilizamos esos datos para contactarle según sus
@@ -171,9 +197,13 @@ teleconsulta</td>
 tratamiento es necesario para su asistencia sanitaria y para la gestión del servicio de asistencia.
 Se realiza por profesionales sanitarios sujetos al secreto profesional, o bajo su responsabilidad,
 conforme al artículo 9.3 del RGPD.</td></tr>
-<tr><td>Alimentar el cuadro de mando clínico y calcular los indicadores de fragilidad (riesgo de
-sarcopenia, riesgo de caída)</td>
+<tr><td>Alimentar el cuadro de mando clínico (escalas de autonomía y de cognición, seguimiento de las
+tomas, de las mediciones y de los eventos de salud)</td>
 <td>Art. 6.1.b y art. 9.2.h del RGPD</td></tr>
+<tr><td>Avisar a sus allegados cuando una toma no se marca y enviarles un resumen semanal, según sus
+ajustes</td>
+<td>Art. 6.1.b y art. 9.2.h del RGPD. Citar el nombre del medicamento en estos mensajes se basa en su
+consentimiento explícito (art. 9.2.a), que puede retirar en cualquier momento en la aplicación.</td></tr>
 <tr><td>Transmitir los informes de síntesis entre usted, sus cuidadores autorizados y los
 profesionales sanitarios de referencia</td>
 <td>Art. 6.1.b y art. 9.2.h del RGPD. La designación de un cuidador autorizado depende de su decisión
@@ -208,6 +238,18 @@ No realizamos elaboración de perfiles con ninguna otra finalidad.</p>
 <h2>6. ¿Quién tiene acceso a sus datos?</h2>
 <p><strong>Su equipo asistencial.</strong> El profesional sanitario que le atiende accede a su
 historial en el marco de su asistencia. Está sujeto al secreto profesional.</p>
+<p><strong>El colega con quien su médico comparte su seguimiento.</strong> Cuando la función está
+disponible, su médico de cabecera puede compartir su seguimiento con otro médico, por un tiempo
+limitado o hasta que se retire. Ese colega, sujeto al secreto, tiene entonces el mismo acceso que su
+médico de cabecera. Se le avisa cada vez que se comparte o se retira.</p>
+<p><strong>Los profesionales de su centro asistencial.</strong> Si le atiende un centro asistencial,
+sus profesionales acceden a su historial asistencial para su atención y pueden introducir por usted
+una medición o una toma; sus registros llevan su nombre. Su médico o el administrador también pueden
+asignarle un profesional concreto, que le encuentra entonces en su lista de pacientes.</p>
+<p><strong>El administrador médico de la plataforma.</strong> Un médico administrador, sujeto al
+secreto, puede consultar los historiales para seguir la calidad de la asistencia y añadir una opinión
+para sus médicos. No modifica sus datos asistenciales. Cada vez que el administrador abre su ficha sin ser uno de sus
+médicos, queda registrado (quién, qué historial, cuándo) en un registro de accesos.</p>
 <p><strong>El colega al que su médico envía un resumen.</strong> Para una opinión o para el relevo de
 su asistencia, su médico puede enviar el resumen de su historial a otro profesional sanitario, también
 sujeto al secreto. Como el resumen se guarda en sus documentos, usted lo ve, así como las personas con
@@ -215,6 +257,8 @@ acceso a sus documentos (el gestor de su centro asistencial, los cuidadores a lo
 documentos).</p>
 <p><strong>Los cuidadores que usted autoriza.</strong> Usted decide quién, entre sus allegados, puede
 acceder a qué. Esta autorización es revocable en cualquier momento desde la aplicación.</p>
+<p><strong>Los allegados que designa como contactos.</strong> Solo reciben las alertas y el resumen
+semanal descritos en el apartado 4, según sus ajustes, y pueden darse de baja.</p>
 <p><strong>Las personas con las que usted comparte un documento.</strong> Desde la aplicación, puede
 compartir un documento, por ejemplo una copia de prescripción con su farmacéutico, mediante la
 aplicación que elija (mensajería, correo…). El destinatario recibe entonces el documento: usted decide
@@ -237,8 +281,9 @@ los documentos</td><td>Unión Europea (región <code>europe-west1</code>, Bélgi
 <tr><td>NRS360</td><td>Envío de los SMS de notificación y de los códigos de acceso</td><td>Malí</td></tr>
 <tr><td>Orange Money</td><td>Tratamiento de los pagos de suscripción</td><td>Malí</td></tr>
 <tr><td>VIDAL</td><td>Base de referencia de medicamentos, consultada por nuestros servidores para
-mostrar los prospectos. Esta consulta se refiere a referencias de medicamentos, no a su
-identidad.</td><td>Unión Europea</td></tr>
+mostrar los prospectos y para detectar las interacciones y contraindicaciones de sus tratamientos.
+Para este análisis, VIDAL recibe sus tratamientos (medicamentos, dosis, frecuencias, duraciones) y su perfil (sexo,
+fecha de nacimiento, peso, talla), <strong>sin su nombre ni sus datos de contacto</strong>.</td><td>Unión Europea</td></tr>
 </table>
 <p>También podemos comunicar sus datos a las autoridades judiciales o administrativas legalmente
 habilitadas para solicitarlos, dentro de los límites de lo que la ley exige.</p>
@@ -255,7 +300,10 @@ tratamiento de los pagos) y, para determinadas operaciones técnicas, proveedore
 Estados Unidos. Estas transferencias se rigen por las <strong>cláusulas contractuales tipo</strong>
 adoptadas por la Comisión Europea (artículo 46.2.c del RGPD), completadas en su caso con medidas
 técnicas y organizativas adicionales. Los datos transferidos se limitan a lo que la prestación exige:
-un número de teléfono y el contenido de una notificación para el envío de SMS; una referencia de
+un número de teléfono y el contenido de una notificación para el envío de SMS (para una alerta, a usted
+o a un allegado: su nombre, la hora prevista y, solo si usted lo ha aceptado, el nombre del
+medicamento; para el resumen semanal: su nombre, las fechas de la semana, el número de tomas marcadas
+sobre previstas, el número de mediciones introducidas y la fecha de la próxima cita); una referencia de
 suscripción, un importe y un estado de transacción para el pago. <strong>No se transfiere a estos proveedores
 ningún documento médico ni ninguna historia clínica.</strong></p>
 <p><strong>Transferencias desde los países de África Occidental.</strong> Para los pacientes que allí
@@ -277,6 +325,10 @@ apartado 2.</p>
 duración limitada.</li>
 <li>Sus documentos médicos no están expuestos públicamente: se sirven mediante enlaces firmados de
 uso restringido que caducan a los quince minutos.</li>
+<li>Para que la aplicación funcione sin red, una copia de su ficha de emergencia, de sus tratamientos y
+de su agenda de tomas se guarda en su teléfono, <strong>cifrada</strong> (Keychain en iOS, Keystore en
+Android). Las fotos de sus cajas de medicamentos se guardan en un espacio privado de la aplicación. Estas
+copias se borran cuando cierra la sesión.</li>
 <li>Los secretos técnicos del servicio se conservan en una bóveda gestionada (Google Secret
 Manager).</li>
 <li>El acceso a la información del paciente está estrictamente limitado a los profesionales
@@ -288,18 +340,19 @@ sanitarios habilitados y a las personas que usted haya autorizado expresamente.<
 recogidos y, después, durante los plazos de archivo que la ley impone.</p>
 <table>
 <tr><th>Categoría</th><th>Plazo de conservación</th></tr>
-<tr><td>Historia clínica y datos clínicos (antecedentes, escalas ADL, IADL, MMSE, CFS, mediciones del
-gerontómetro, prescripciones, documentos médicos)</td>
+<tr><td>Historia clínica y datos clínicos (antecedentes, escalas ADL, IADL, MMSE, CFS, mediciones,
+eventos de salud, prescripciones y tomas, mensajes con sus profesionales, opiniones, documentos
+médicos)</td>
 <td>Durante la relación asistencial y, después, archivados <strong>30 años desde el último
 contacto</strong>, sin exceder de 50 años</td></tr>
-<tr><td>Datos de telemetría de la pulsera conectada (pasos, frecuencia cardiaca, saturación)</td>
-<td>12 meses móviles en el cuadro de mando activo; más allá, los datos se anonimizan o se
-suprimen</td></tr>
+<tr><td>Registro de las consultas de su historial por el administrador médico</td>
+<td>Durante el plazo de archivo de su historia clínica</td></tr>
 <tr><td>Cuenta, identificación y perfil</td>
 <td>Durante todo el tiempo de uso de la aplicación y, después, suprimidos o anonimizados en un plazo
 máximo de <strong>30 días</strong> tras el cierre de la cuenta o una solicitud formal de supresión,
 sin perjuicio del archivo de la historia clínica indicado anteriormente</td></tr>
-<tr><td>Contactos de sus allegados</td><td>Se suprimen al cerrarse la cuenta</td></tr>
+<tr><td>Contactos de sus allegados</td><td>Se suprimen en un plazo máximo de <strong>30 días</strong>
+tras el cierre de la cuenta; un allegado que se da de baja ya no recibe ningún mensaje</td></tr>
 <tr><td>Suscripción y facturación</td><td>10 años desde el cierre del ejercicio contable
 correspondiente, conforme a la legislación contable belga</td></tr>
 <tr><td>Registros técnicos del servidor</td><td>12 meses</td></tr>

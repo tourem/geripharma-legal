@@ -53,8 +53,8 @@ measurements, store medical documents and take part in video consultations.</p>
 sensitive data. This policy sets out what data is collected, why, how it is secured, who it is shared
 with, and what your rights are.</p>
 <p>It applies to the Geripharma mobile application (<code>com.geripharma.app</code>) on Android and
-iOS, to the connected devices associated with it, and to the services delivered by our servers,
-wherever you live.</p>
+iOS, to the web space reserved for healthcare professionals, and to the services delivered by our
+servers, wherever you live.</p>
 <h2>2. Who is responsible for your data?</h2>
 <p>The Geripharma application is published by <strong>Gerimassy Consulting SRL</strong>, a company
 incorporated under Belgian law, which acts as the controller of your data.</p>
@@ -84,7 +84,8 @@ differ, we apply the more protective one.</p>
 <table>
 <tr><th>Category</th><th>Data concerned</th></tr>
 <tr><td><strong>Account and identification</strong></td><td>Email address, password (never stored in
-plain text), first name, last name, medical identifier, authentication method. If you sign in with
+plain text), first name, last name, medical identifier, country and time zone (for your reminders and
+your country's emergency numbers), authentication method. If you sign in with
 your phone: your phone number and the one-time sign-in codes sent by text message (only their hash is
 kept, valid for 10 minutes). The 4-digit secret code and the fingerprint or face that open the app stay
 on your phone: they are never sent to us.</td></tr>
@@ -92,7 +93,20 @@ on your phone: they are never sent to us.</td></tr>
 hand.</td></tr>
 <tr><td><strong>Clinical and gerontological data</strong></td><td>Allergies, medical history, number
 of chronic conditions, notes from the healthcare professional, autonomy and cognition scores (ADL,
-IADL, MMSE, CFS), medical documents you upload, appointments and video consultations.</td></tr>
+IADL, MMSE, CFS), medical documents you upload, appointments and video consultations (including the time
+of each participant's first entry and last exit).</td></tr>
+<tr><td><strong>Health events</strong></td><td>A fall, faintness, hospital stay or other event that you
+or your caregiver report in the app: type, date and time, optional written comment or, where the feature
+is offered, voice recording, and who reported it. They are read by those who see your measurements (your doctors, the staff of
+your healthcare facility, the caregivers you have opened your measurements to).</td></tr>
+<tr><td><strong>Messages</strong></td><td>Messages exchanged with the doctors following you: text
+and, where the feature is offered, voice recordings, with their date and whether they have been read.
+A caregiver you have opened messaging to reads your conversations and, if allowed to enter data, writes
+on your behalf: their name is then shown under the message, for you and for the doctor.</td></tr>
+<tr><td><strong>Medical administrator's opinions</strong></td><td>A written opinion that a doctor who
+administers the platform may add to your record, and your doctors' replies, dated and signed. They are
+read only by the administrator and the doctors following you; they can be neither changed nor
+deleted.</td></tr>
 <tr><td><strong>Photos</strong></td><td>Photos you take with the camera or choose from your gallery in
 the app: a medical document (paper prescription, test result) added to your documents, or a medicine
 box. Only the chosen photo is read, never the rest of your gallery; it is reduced before upload and
@@ -102,14 +116,16 @@ caregiver allowed to enter data, to whom you have opened your documents, can als
 you; they are then shown as the author and can delete the ones they added. You can delete the
 documents you added yourself or that one of your caregivers added; photos are erased with your
 account.</td></tr>
-<tr><td><strong>Measurements you record</strong></td><td>Readings you enter (blood glucose, blood
-pressure, etc.) and measurements from the gerontometer (grip strength, urinary flow strength, bowel
-rhythm, caloric intake).</td></tr>
-<tr><td><strong>Telemetry data</strong></td><td>Where a connected bracelet is paired with your
-account: heart rate, blood pressure, oxygen saturation (SpO₂), daily step count, movement and fall
-detection.</td></tr>
-<tr><td><strong>Medication</strong></td><td>Prescriptions, medication intake, adherence and
-polypharmacy management. Over-the-counter medicines and traditional remedies that you or your caregiver
+<tr><td><strong>Measurements you record</strong></td><td>Readings entered by you, your caregiver or
+a healthcare professional (blood glucose, blood pressure, weight, etc.), with their date and author. Where the feature is
+offered, a photo of the measuring device's screen may be attached: it is read by those who see your
+measurements and erased with the measurement and with your account.</td></tr>
+<tr><td><strong>Medication</strong></td><td>Prescriptions, medication intake (checked, cancelled or
+reported as not taken, with the reason chosen: forgot, out of stock, cost, side effect, fasting or
+other) and who recorded it, adherence and polypharmacy management. Medicine stock you enter (quantity
+and date of the count), low-stock alert threshold, renewal requests sent to your doctor, and low-stock
+or end-of-treatment notifications sent to you and to the caregivers you have opened your treatment to.
+Price of a box and estimated monthly cost of your treatment. Over-the-counter medicines and traditional remedies that you or your caregiver
 report (name, type, approximate frequency, optional photo): read by your doctors and shown on your
 emergency card, they are not analysed for interactions.</td></tr>
 <tr><td><strong>Prescription copies</strong></td><td>A dated copy of your current prescriptions,
@@ -126,9 +142,18 @@ by the platform administrator.</td></tr>
 colleague: identity, allergies, medical history, current and stopped treatments, products you report taking without a prescription, 30-day adherence,
 latest measurements and, if they choose, consultation notes. It is stored in your documents and can be
 neither changed nor deleted.</td></tr>
-<tr><td><strong>Your relatives' contact details</strong></td><td>Name, phone number, email address
-and preferred contact channel (email, SMS or WhatsApp) of the people you designate as contacts or
-authorised carers.</td></tr>
+<tr><td><strong>Your relatives' contact details</strong></td><td>Name, phone number, email address,
+preferred contact channel (email or SMS) and priority order of the people you designate as contacts or
+authorised caregivers. For the alerts and the weekly summary described below: the date each relative was
+informed, the date of their agreement and, where applicable, of their unsubscription.</td></tr>
+<tr><td><strong>Alerts to relatives and weekly summary</strong></td><td>Where the feature is offered
+and according to your settings: if a dose is not checked, a text message is sent to you, then your
+relatives are alerted one after another. The message gives your first name and the scheduled time; it
+names the medicine only if <strong>you</strong> have agreed to it in the app. Each relative receives a
+link to say they are taking care of it or to stop receiving these messages. The weekly summary sent to
+your caregivers (notification) and to the relatives who have agreed to it (text message) contains only
+your first name and figures: doses checked out of doses scheduled, number of measurements entered and date of the next
+appointment. We keep a record of these messages.</td></tr>
 <tr><td><strong>Subscription and payment</strong></td><td>The plan chosen, the amount, date and status
 of each payment, the subscription end date and, when a caregiver pays for their relative, the identity
 of the payer. Payment is made with <strong>Orange Money</strong>: your Orange Money number and PIN are
@@ -146,10 +171,11 @@ professionals. These events contain <strong>no medication name, no measurement v
 data</strong>.</td></tr>
 </table>
 <p><strong>Where does this data come from?</strong> Most of it comes from you: what you enter in the
-application, what you upload to it, and the measurements produced by the connected devices you use.
-Some clinical data is recorded by the healthcare professional following you, as part of your care.
+application and what you upload to it. Some is entered for you by the caregivers you have authorised
+or by the staff of your healthcare facility. Some clinical data is recorded by the healthcare
+professionals following you, as part of your care.
 Technical data is generated automatically by the application and by our servers.</p>
-<p>When you record a relative as a contact or an authorised carer, you provide us with data about
+<p>When you record a relative as a contact or an authorised caregiver, you provide us with data about
 them: it is your responsibility to inform them. We use that data only to contact them as you have
 instructed, and they have the same rights over it as you have over yours.</p>
 <p>Health data is <strong>sensitive data</strong>: it constitutes a special category under Article 9
@@ -166,12 +192,16 @@ service</td>
 processing is necessary for your health care and for the management of health care services. It is
 carried out by, or under the responsibility of, healthcare professionals bound by an obligation of
 professional secrecy, in accordance with Article 9(3) GDPR.</td></tr>
-<tr><td>Populating the clinical dashboard and computing frailty indicators (sarcopenia risk, fall
-risk)</td>
+<tr><td>Populating the clinical dashboard (autonomy and cognition scores, monitoring of doses,
+measurements and health events)</td>
 <td>Art. 6(1)(b) and Art. 9(2)(h) GDPR</td></tr>
-<tr><td>Sharing summary reports between you, your authorised carers and the referring healthcare
+<tr><td>Alerting your relatives when a dose is not checked and sending them a weekly summary, according
+to your settings</td>
+<td>Art. 6(1)(b) and Art. 9(2)(h) GDPR. Naming the medicine in these messages relies on your explicit
+consent (Art. 9(2)(a)), which you can withdraw at any time in the app.</td></tr>
+<tr><td>Sharing summary reports between you, your authorised caregivers and the referring healthcare
 professionals</td>
-<td>Art. 6(1)(b) and Art. 9(2)(h) GDPR. Designating an authorised carer is your decision and can be
+<td>Art. 6(1)(b) and Art. 9(2)(h) GDPR. Designating an authorised caregiver is your decision and can be
 revoked at any time.</td></tr>
 <tr><td>Improving treatment adherence and medication safety</td>
 <td>Art. 6(1)(b) and Art. 9(2)(h) GDPR</td></tr>
@@ -203,13 +233,27 @@ for any other purpose.</p>
 <h2>6. Who has access to your data?</h2>
 <p><strong>Your care team.</strong> The healthcare professional following you accesses your record as
 part of your care. They are bound by professional secrecy.</p>
+<p><strong>The colleague your doctor shares your care with.</strong> Where the feature is offered, your
+attending doctor may share your care with another doctor, for a limited period or until the sharing is
+withdrawn. That colleague, bound by secrecy, then has the same access as your attending doctor. You are
+notified each time sharing starts or ends.</p>
+<p><strong>The staff of your healthcare facility.</strong> If you are followed by a healthcare
+facility, its staff members access your care record for your care and may enter a measurement or a
+dose for you; their entries bear their name. Your doctor or the administrator may also assign you to a
+specific staff member, who then finds you in their list of patients.</p>
+<p><strong>The platform's medical administrator.</strong> A doctor who administers the platform, bound
+by secrecy, may consult records to monitor the quality of care and add an opinion for your doctors.
+They do not change your care data. Each time the administrator opens your record when they are not one
+of your doctors, this is recorded (who, which record, when) in an access log.</p>
 <p><strong>The colleague to whom your doctor sends a summary.</strong> For an opinion or to hand over
 your care, your doctor may send the summary of your record to another healthcare professional, who is
 also bound by secrecy. As the summary is stored in your documents, you see it, as do the people with
-access to your documents (the manager of your care facility, carers to whom you opened your
+access to your documents (the manager of your care facility, caregivers to whom you opened your
 documents).</p>
-<p><strong>The carers you authorise.</strong> You decide which of your relatives may access what.
+<p><strong>The caregivers you authorise.</strong> You decide which of your relatives may access what.
 That authorisation can be revoked at any time from the application.</p>
+<p><strong>The relatives you designate as contacts.</strong> They only receive the alerts and the
+weekly summary described in section 4, according to your settings, and can unsubscribe from them.</p>
 <p><strong>People you share a document with.</strong> From the app, you can share a document, for
 example a prescription copy with your pharmacist, through the app of your choice (messaging, email…).
 The recipient then receives the document: you choose who.</p>
@@ -230,7 +274,9 @@ documents</td><td>European Union (<code>europe-west1</code> region, Belgium)</td
 <tr><td>NRS360</td><td>Sending notification text messages and sign-in codes</td><td>Mali</td></tr>
 <tr><td>Orange Money</td><td>Processing subscription payments</td><td>Mali</td></tr>
 <tr><td>VIDAL</td><td>Medicine reference database, queried by our servers to display package
-leaflets. This query concerns medicine references, not your identity.</td><td>European Union</td></tr>
+leaflets and to detect interactions and contraindications in your treatments. For this analysis, VIDAL
+receives your treatments (medicines, doses, frequencies, durations) and your profile (sex, date of birth, weight,
+height), <strong>without your name or contact details</strong>.</td><td>European Union</td></tr>
 </table>
 <p>We may also disclose your data to judicial or administrative authorities legally empowered to
 request it, within the limits of what the law requires.</p>
@@ -247,7 +293,10 @@ technical operations, providers established in the United States. These transfer
 <strong>standard contractual clauses</strong> adopted by the European Commission (Article 46(2)(c)
 GDPR), supplemented where necessary by additional technical and organisational measures. The data
 transferred is limited to what the service requires: a phone number and the content of a notification
-for text messages; a subscription reference, an amount and a transaction status for payment. <strong>No medical
+for text messages (for an alert, to you or to a relative: your first name, the scheduled time and, only
+if you have agreed to it, the name of the medicine; for the weekly summary: your first name, the dates of
+the week, the number of doses checked out of doses scheduled, the number of measurements entered and the
+date of the next appointment); a subscription reference, an amount and a transaction status for payment. <strong>No medical
 document and no health record is transferred to these providers.</strong></p>
 <p><strong>Transfers from West African countries.</strong> For patients residing there, storing data
 on our servers constitutes a transfer outside the country of residence under the applicable national
@@ -266,6 +315,10 @@ the competent national regulators.</p>
 lifetime.</li>
 <li>Your medical documents are not publicly exposed: they are served through restricted signed links
 that expire after fifteen minutes.</li>
+<li>So that the app works without a network, a copy of your emergency card, your treatments and your
+dose schedule is kept on your phone, <strong>encrypted</strong> (Keychain on iOS, Keystore on Android).
+The photos of your medicine boxes are kept in a private area of the app. These copies are erased when
+you sign out.</li>
 <li>Technical secrets for the service are held in a managed vault (Google Secret Manager).</li>
 <li>Access to patient information is strictly limited to authorised healthcare professionals and to
 the people you have explicitly authorised.</li>
@@ -276,17 +329,18 @@ the people you have explicitly authorised.</li>
 then for the archiving periods the law requires.</p>
 <table>
 <tr><th>Category</th><th>Retention period</th></tr>
-<tr><td>Health record and clinical data (history, ADL, IADL, MMSE, CFS scores, gerontometer
-measurements, prescriptions, medical documents)</td>
+<tr><td>Health record and clinical data (history, ADL, IADL, MMSE, CFS scores, measurements, health
+events, prescriptions and doses, messages with your doctors, opinions, medical documents)</td>
 <td>For the duration of the care relationship, then archived for <strong>30 years from the last
 contact</strong>, not exceeding 50 years</td></tr>
-<tr><td>Connected bracelet telemetry (steps, heart rate, saturation)</td>
-<td>A rolling 12 months in the active dashboard; beyond that, the data is anonymised or deleted</td></tr>
+<tr><td>Log of consultations of your record by the medical administrator</td>
+<td>For the archiving period of your health record</td></tr>
 <tr><td>Account, identification and profile</td>
 <td>For as long as you use the application, then deleted or anonymised within a maximum of
 <strong>30 days</strong> following closure of the account or a formal erasure request, subject to the
 archiving of the health record set out above</td></tr>
-<tr><td>Your relatives' contact details</td><td>Deleted when the account is closed</td></tr>
+<tr><td>Your relatives' contact details</td><td>Deleted within a maximum of <strong>30 days</strong>
+following closure of the account; a relative who unsubscribes no longer receives any message</td></tr>
 <tr><td>Subscription and billing</td><td>10 years from the close of the relevant financial year, in
 accordance with Belgian accounting law</td></tr>
 <tr><td>Server technical logs</td><td>12 months</td></tr>
